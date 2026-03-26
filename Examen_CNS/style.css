@@ -1,0 +1,311 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #fffdfd;
+    color: #2b2b2b;
+    line-height: 1.6;
+}
+
+/* ENCABEZADO */
+.encabezado {
+    background: linear-gradient(rgba(90, 0, 20, 0.75), rgba(120, 0, 30, 0.75)),
+                url('img/congreso.jpg') center/cover no-repeat;
+    color: white;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.encabezado h1 {
+    font-size: 2.2rem;
+    margin-bottom: 10px;
+}
+
+.subtitulo {
+    font-size: 1.3rem;
+    font-style: italic;
+    margin-bottom: 8px;
+}
+
+/* MENU */
+.menu {
+    background-color: #6b001b;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.menu ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.menu ul li a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 15px 20px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.menu ul li a:hover {
+    background-color: #900c2f;
+}
+
+/* SECCIONES */
+.seccion {
+    width: 90%;
+    max-width: 1100px;
+    margin: 40px auto;
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.seccion h2 {
+    color: #7a001f;
+    margin-bottom: 20px;
+    border-bottom: 3px solid #c9a3ad;
+    padding-bottom: 8px;
+}
+
+/* INFORMACION */
+.info-contenido {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+.info-imagen,
+.info-horarios {
+    flex: 1 1 400px;
+}
+
+.info-imagen img {
+    width: 100%;
+    border-radius: 8px;
+    border: 3px solid #7a001f;
+}
+
+.info-horarios ul {
+    margin-top: 10px;
+    padding-left: 20px;
+}
+
+.audio-box {
+    margin-top: 30px;
+    padding: 20px;
+    background-color: #f8f1f3;
+    border-left: 5px solid #7a001f;
+    border-radius: 8px;
+}
+
+.audio-box audio {
+    margin-top: 12px;
+    width: 100%;
+}
+
+/* PONENTES */
+.ponentes-contenedor {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.ponente-card {
+    background-color: #fff8f9;
+    border: 1px solid #d9b7c0;
+    border-radius: 10px;
+    padding: 18px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.ponente-card:hover {
+    transform: translateY(-5px);
+}
+
+.ponente-card img {
+    width: 140px;
+    height: 140px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid #7a001f;
+    margin-bottom: 12px;
+}
+
+.ponente-card h3 {
+    color: #7a001f;
+    margin-bottom: 8px;
+}
+
+/* TABLA */
+.tabla-talleres {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.tabla-talleres th,
+.tabla-talleres td {
+    border: 1px solid #8f5b68;
+    padding: 12px;
+    text-align: center;
+}
+
+.tabla-talleres th {
+    background-color: #7a001f;
+    color: white;
+}
+
+.tabla-talleres tr:nth-child(even) {
+    background-color: #f9eef1;
+}
+
+/* INFORMES */
+.informes-box {
+    background-color: #f8f1f3;
+    padding: 20px;
+    border-left: 5px solid #7a001f;
+    border-radius: 8px;
+}
+
+/* FORMULARIO */
+.formulario {
+    background-color: #f2f2f2;
+    padding: 0 0 30px 0;
+    border: 1px solid #ccc;
+}
+
+.barra-titulo {
+    background-color: #666;
+    color: white;
+    padding: 12px 15px;
+    margin-bottom: 20px;
+}
+
+.barra-titulo h3 {
+    font-size: 1.4rem;
+}
+
+.fila-form {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    padding: 12px 25px;
+    flex-wrap: wrap;
+}
+
+.fila-form label {
+    width: 260px;
+    font-weight: bold;
+    color: #444;
+}
+
+.fila-form label span {
+    color: red;
+}
+
+.fila-form label small {
+    font-weight: normal;
+    font-style: italic;
+    color: #666;
+}
+
+.fila-form input,
+.fila-form select,
+.fila-form textarea {
+    flex: 1;
+    min-width: 250px;
+    padding: 10px;
+    border: 1px solid #aaa;
+    background-color: white;
+    font-size: 1rem;
+}
+
+/* FACTURA */
+.factura-box {
+    padding: 10px 25px;
+}
+
+.factura-opciones {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin-bottom: 10px;
+}
+
+.factura-opciones label span {
+    color: red;
+}
+
+.radio-group {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.nota-fiscal {
+    font-style: italic;
+    color: #555;
+    margin-bottom: 15px;
+}
+
+/* BOTON */
+.boton-centro {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.boton-centro button {
+    background-color: #7a001f;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    font-size: 1rem;
+    cursor: pointer;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.boton-centro button:hover {
+    background-color: #a1002b;
+}
+
+/* FOOTER */
+.pie {
+    background-color: #3b0010;
+    color: white;
+    text-align: center;
+    padding: 18px;
+    margin-top: 30px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .encabezado h1 {
+        font-size: 1.6rem;
+    }
+
+    .fila-form {
+        flex-direction: column;
+    }
+
+    .fila-form label {
+        width: 100%;
+    }
+
+    .menu ul {
+        flex-direction: column;
+    }
+}
